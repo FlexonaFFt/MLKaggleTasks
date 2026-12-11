@@ -1,7 +1,7 @@
 {
-  "id": "flexonafft/83-lv-matched-gemini-specialist",
-  "title": "NTL | Matched Gemini Specialist",
-  "code_file": "83_lv_matched_gemini_specialist.ipynb",
+  "id": "flexonafft/96-lv-no-sinkhorn",
+  "title": "NTL | No Sinkhorn",
+  "code_file": "96_lv_no_sinkhorn.ipynb",
   "language": "python",
   "kernel_type": "notebook",
   "is_private": false,
@@ -40,8 +40,7 @@
     "dhruvtibarewal/nlm-l24-adapters-v5",
     "prvsiyan/prvsiyans-extended-name-that-llm-dataset",
     "bbucxi/qwen35-9b-safetensors",
-    "pjmathematician/ultrabert-380m-ntl",
-    "c0nn1e/ntl-gemini-37-38-flash-matched-pairs/1"
+    "pjmathematician/ultrabert-380m-ntl"
   ],
   "kernel_sources": [
     "lucasboesen/name-that-llm-glm4-9b-trunc25",

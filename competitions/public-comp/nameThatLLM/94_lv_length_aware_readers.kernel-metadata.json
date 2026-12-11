@@ -1,7 +1,7 @@
 {
-  "id": "flexonafft/86-lv-stronger-prior-target",
-  "title": "NTL | Stronger Prior Target",
-  "code_file": "86_lv_stronger_prior_target.ipynb",
+  "id": "flexonafft/94-lv-length-aware-readers",
+  "title": "NTL | Length-Aware Readers",
+  "code_file": "94_lv_length_aware_readers.ipynb",
   "language": "python",
   "kernel_type": "notebook",
   "is_private": false,
